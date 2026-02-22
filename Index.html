@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northeast Miners</title>
+  <style>
+    /* Full-screen dark background */
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background-color: #0b0c1a; /* Dark navy */
+      color: #00ff99; /* Neon green text */
+      font-family: 'Courier New', Courier, monospace;
+      overflow: hidden;
+    }
+
+    /* Matrix-style log container */
+    #log-container {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      white-space: pre;
+      font-size: 12px;
+      line-height: 14px;
+      opacity: 0.15; /* subtle background effect */
+      animation: scrollLogs 20s linear infinite;
+    }
+
+    @keyframes scrollLogs {
+      0% { transform: translateY(100%); }
+      100% { transform: translateY(-100%); }
+    }
+
+    /* Header / logo area */
+    #header {
+      position: relative;
+      text-align: center;
+      top: 20%;
+      color: #ffffff;
+    }
+
+    #logo {
+      font-size: 80px;
+      font-weight: bold;
+      color: #00aaff; /* Electric blue placeholder for hash + lightning */
+    }
+
+    #site-name {
+      font-size: 36px;
+      margin-top: 10px;
+      letter-spacing: 2px;
+      color: #ffffff;
+    }
+
+    /* Optional content section */
+    #content {
+      position: relative;
+      text-align: center;
+      top: 25%;
+      color: #ffffff;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Matrix-style mining log background -->
+  <div id="log-container">
+asic_result: Nonce difficulty 456.03 of 1000
+stratum_task: result:true
+http_server: File sending complete
+stratum_api: tx: {"id": 3541, "method": "mining.submit"}
+asic_result: Nonce difficulty 605.56 of 1000
+http_server: Redirecting to root
+stratum_task: message result accepted
+http_server: File sending complete
+asic_result: Nonce difficulty 2151.33 of 1000
+</div>
+
+<!-- Header / Logo -->
+<div id="header">
+  <div id="logo">#⚡</div>
+  <div id="site-name">NORTHEAST MINERS</div>
+</div>
+
+<!-- Optional content -->
+<div id="content">
+  <p>Crypto mining education, guides, and trusted hardware resources.</p>
+</div>
+</body>
+</html>
